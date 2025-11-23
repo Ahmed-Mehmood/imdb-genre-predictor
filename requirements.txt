@@ -1,0 +1,6 @@
+streamlit
+scikit-learn
+numpy
+pandas
+xgboost  # if your best model is XGBoost
+
